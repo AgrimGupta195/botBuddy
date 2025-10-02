@@ -9,7 +9,6 @@ import createBrowserTools from './tools.js';
 import SYSTEM_PROMPT from './systemPrompt.js';
 import { aisdk } from '@openai/agents-extensions';
 import { google } from '@ai-sdk/google';
-// --- System Configuration ---
 
 setTracingDisabled(true);
 
